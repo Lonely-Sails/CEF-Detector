@@ -1,0 +1,248 @@
+:root {
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  color: #0f172a;
+  background: radial-gradient(circle at top, #d0e9ff 0%, #f8fafc 40%, #eef2ff 100%);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button {
+  appearance: none;
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.6rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.primary {
+  background: linear-gradient(135deg, #3366ff, #22d3ee);
+  color: #ffffff;
+  box-shadow: 0 18px 40px rgba(51, 102, 255, 0.12);
+}
+
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.hero {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.75fr 1fr;
+  align-items: stretch;
+  margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1.02;
+}
+
+.intro {
+  margin: 1rem 0 1.8rem;
+  max-width: 42rem;
+  font-size: 1.05rem;
+  color: #475569;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+#status {
+  color: #334155;
+  font-weight: 600;
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 24px;
+  padding: 1.8rem;
+  display: grid;
+  gap: 1.1rem;
+  min-height: 220px;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.metric span {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.metric small {
+  color: #64748b;
+}
+
+.metric.detail small {
+  font-size: 0.95rem;
+}
+
+.results {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  padding: 1.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.06);
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.results-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #dc2626;
+}
+
+.results-header p {
+  margin: 0.25rem 0 0;
+  color: #64748b;
+}
+
+.results-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.result-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: #f8fafc;
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  align-items: center;
+}
+
+.result-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.app-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+  box-shadow: 0 12px 30px rgba(51, 102, 255, 0.08);
+  overflow: hidden;
+}
+
+.app-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.app-meta strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.app-meta small {
+  display: block;
+  color: #64748b;
+  margin-top: 0.35rem;
+}
+
+.result-card strong {
+  display: block;
+  font-size: 1rem;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.result-card small {
+  color: #64748b;
+}
+
+.result-right {
+  text-align: right;
+}
+
+.result-right span {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.result-right small {
+  display: block;
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 660px) {
+  .app-shell {
+    padding: 1.2rem;
+  }
+  .result-card {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .result-right {
+    text-align: left;
+  }
+}

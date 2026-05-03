@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CEF Detector</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">CEF Detector</p>
+          <h1>多平台 CEF 软件快速检测</h1>
+          <p class="intro">
+            自动扫描常见安装目录，快速识别使用 CEF 的应用程序并统计占用空间。
+          </p>
+          <div class="controls">
+            <button id="scan-button" class="primary">开始扫描</button>
+            <span id="status">准备就绪</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="metric">
+            <span id="summary-count">0</span>
+            <small>已识别项</small>
+          </div>
+          <div class="metric">
+            <span id="summary-size">0B</span>
+            <small>总占用空间</small>
+          </div>
+          <div class="metric detail">
+            <small>结果显示最优项，保持扫描速度与界面简洁。</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="results" id="results-section">
+        <div class="results-header">
+          <div>
+            <h2>CEF 应用喜报</h2>
+            <p id="scan-info">点击“开始扫描”查看系统内 CEF 使用应用及占用空间。</p>
+          </div>
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </section>
+    </main>
+  </body>
+</html>
